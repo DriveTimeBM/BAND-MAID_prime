@@ -29,8 +29,42 @@
         "time": "18:09",
         "song": "YOLO"
       }
-    ]
+    ],
+    "next": "135822"
   },   
+  "135822": {
+    "title": "BAND-MAID SPIN-OFF OKYUJI Medium in Summer (Aug. 30, 2024) part 2",
+    "venue": "Spotify O-EAST",
+    "date": "2024-08-30",
+    "notes": "#2 of 4 [19:57]",
+    "setlist": [
+      {
+        "time": "00:00",
+        "song": "Wonderland"
+      },
+      {
+        "time": "04:15",
+        "song": "MC"
+      },
+      {
+        "time": "04:49",
+        "song": "azure"
+      },
+      {
+        "time": "07:41",
+        "song": "matchless GUM"
+      },
+      {
+        "time": "11:04",
+        "song": "anemone"
+      },
+      {
+        "time": "15:38",
+        "song": "PAGE"
+      }
+    ],
+    "previous": "135330"
+  },     
   "135361": {
     "title": "BAND-MAID WORLD TOUR 2026 FINAL NIPPON BUDOKAN Behind The Scenes",
     "venue": "NIPPON BUDOKAN",
