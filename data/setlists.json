@@ -63,8 +63,42 @@
         "song": "PAGE"
       }
     ],
-    "previous": "135330"
-  },     
+    "previous": "135330",
+        "next": "136186"
+  },         
+  "136186": {
+    "title": "BAND-MAID SPIN-OFF OKYUJI Medium in Summer (Aug. 30, 2024) part 3",
+    "venue": "Spotify O-EAST",
+    "date": "2024-08-30",
+    "notes": "#3 of 4 [23:49]",
+    "setlist": [
+      {
+        "time": "00:00",
+        "song": "Big Dad"
+      },
+      {
+        "time": "05:00",
+        "song": "Memorable"
+      },
+      {
+        "time": "08:25",
+        "song": "Catharsis"
+      },
+      {
+        "time": "11:45",
+        "song": "endless Story"
+      },
+      {
+        "time": "15:45",
+        "song": "mirage"
+      },
+      {
+        "time": "19:45",
+        "song": "Daydreaming"
+      }
+    ],
+    "previous": "135822"
+  },         
   "135361": {
     "title": "BAND-MAID WORLD TOUR 2026 FINAL NIPPON BUDOKAN Behind The Scenes",
     "venue": "NIPPON BUDOKAN",
